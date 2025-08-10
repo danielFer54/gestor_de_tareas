@@ -1,0 +1,76 @@
+# Gestor de Tareas en Flask
+
+Aplicación web desarrollada con **Flask** y **PostgreSQL** que permite crear, editar, completar y eliminar tareas.  
+
+---
+
+## Características
+
+- Crear tareas con título y descripción.
+- Editar tareas existentes.
+- Marcar y desmarcar tareas como completadas.
+- Filtrar tareas completadas o ver todas.
+- Persistencia de datos con **PostgreSQL**.
+- Mensajes de notificación (flash messages) para feedback al usuario.
+- Estructura de código documentada.
+
+---
+
+##  Tecnologías utilizadas
+
+- [Python 3.x](https://www.python.org/)
+- [Flask](https://flask.palletsprojects.com/)
+- [Flask-SQLAlchemy](https://flask-sqlalchemy.palletsprojects.com/)
+- [PostgreSQL](https://www.postgresql.org/)
+- HTML + Bootstrap 5 para la interfaz.
+
+---
+
+## Estructura del proyecto
+
+ gestor_tareas/
+│
+├── app.py # Aplicación principal Flask
+├── models.py # Definición del modelo Tarea
+├── config.py # Configuración de la app
+├── templates/
+│ └── index.html # Plantilla principal
+└── README.md # Documentación del proyecto
+
+---
+
+## ⚙️ Instalación y configuración
+
+    1. Clonar el repositorio
+
+    git clone https://github.com/usuario/gestor_tareas.git
+    cd gestor_tareas
+
+    2. Intalar dependencias
+
+    pip install -r requirements.txt
+
+    3. Configurar base de datos en postgresql
+
+    CREATE DATABASE gestor_tareas;
+
+    4. En el archivo config.py modifica la URI de conexión
+
+    SQLALCHEMY_DATABASE_URI = "postgresql://usuario:password@localhost/gestor_tareas"
+
+## Ejecutar la aplicacion
+
+py app.py
+
+La aplicación estará disponible en:
+
+http://127.0.0.1:5000/
+
+----
+
+# Desarrollo IA
+
+Se uso la herramienta de IA chatgpt para crear el index.html(fronted) y para la creacion del boton Marcar tareas completas
+Link conversacion:
+
+https://chatgpt.com/share/6899201a-a008-8007-ae8c-8ae7c2dd68d8
